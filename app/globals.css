@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #FFC0CB;
+  --secondary: #FFF5E1;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900;
+  background-image:
+    radial-gradient(1200px 500px at 10% -10%, rgba(56, 189, 248, 0.18), transparent),
+    radial-gradient(800px 400px at 90% 0%, rgba(129, 140, 248, 0.15), transparent);
+}
+
+::selection {
+  background: rgba(56, 189, 248, 0.25);
+}
